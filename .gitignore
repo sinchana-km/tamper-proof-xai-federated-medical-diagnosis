@@ -1,0 +1,17 @@
+﻿venv/
+.venv/
+__pycache__/
+*.pyc
+node_modules/
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+Thumbs.db
+.pytest_cache/
+.mypy_cache/
+blockchain/artifacts/
+blockchain/cache/
+artifacts/
+cache/

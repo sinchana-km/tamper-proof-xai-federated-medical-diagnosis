@@ -1,0 +1,13 @@
+{
+  "name": "tamper-proof-xai-fl-medical",
+  "version": "1.0.0",
+  "description": "Tamper-Proof, Explainable Federated Learning Framework for Multi-Disease Medical Diagnosis",
+  "scripts": {
+    "node": "npx hardhat node --config blockchain/hardhat.config.js",
+    "deploy": "npx hardhat run blockchain/scripts/deploy.js --network localhost --config blockchain/hardhat.config.js"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "hardhat": "^2.22.0"
+  }
+}
